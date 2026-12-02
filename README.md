@@ -24,16 +24,3 @@ Projeto acadêmico simples para cadastro e consulta de produtos em estoque, base
 
 O banco guarda apenas o nome gerado da imagem na coluna `produtos.imagem`; os arquivos ficam em `uploads/produtos/`. Imagens antigas em `uploads/alunos/` foram preservadas, mas não fazem parte do fluxo atual.
 
-## Como testar cada aula
-
-- **Aula 1:** depois de cadastrar uma categoria, crie um produto, edite-o e exclua um produto de teste que não esteja ligado a uma movimentação.
-- **Aula 2:** abra a listagem e os formulários em uma janela de navegador; confira a tabela responsiva, navbar, alertas e modal de exclusão.
-- **Aula 3:** crie uma conta em `cadastro.php`, entre, saia e tente abrir `index.php` sem sessão. O sistema deve voltar ao login.
-- **Aula 4:** cadastre mais de dez produtos e teste busca parcial por nome/código, filtro por categoria, combinação dos filtros e links de página.
-- **Aula 5:** cadastre uma imagem JPG, PNG ou WebP de até 2 MB; tente também uma extensão que não corresponda ao conteúdo. Edite sem escolher arquivo para manter a imagem, depois substitua-a. Exclua somente um produto de teste e confirme a remoção do arquivo correspondente.
-
-## Pendências conhecidas
-
-- O MySQL local estava parado durante a adaptação. Tabelas/colunas reais, migração e operações SQL precisam ser conferidas com o serviço iniciado; nenhum dado ou schema foi alterado nesta sessão.
-- A página do professor e PDFs das aulas não estavam acessíveis/localmente disponíveis. O alinhamento foi feito com o conteúdo existente em `BACKEND/main` e com o escopo de aulas fornecido.
-- As operações de navegação e upload ainda precisam de teste manual no Apache/MySQL local. A sintaxe PHP foi conferida com `php -l`.
